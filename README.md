@@ -44,3 +44,38 @@ You don’t have to ever use `eject`. The curated feature set is suitable for sm
 You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
 
 To learn React, check out the [React documentation](https://reactjs.org/).
+
+# Multi Theme Switcher App
+
+A React + TailwindCSS app that allows switching between multiple UI themes.
+
+## 🚀 Features
+
+- Three theme switcher (Light, Dark, Colorful)
+- Theme persistence using `localStorage`
+- Data fetched from [FakeStoreAPI](https://fakestoreapi.com/)
+- Responsive design
+- TypeScript + TailwindCSS
+- Animation & routing
+
+├── components/ // Reusable UI components
+├── pages/ // Main pages like Home, Products, Contact
+├── context/ // Theme context
+├── App.tsx // Main App layout
+├── index.tsx // App entry
+
+npm install
+npm start
+
+
+---
+
+### 🔄 5. **Push Code to GitHub**
+
+```bash
+git add .
+git commit -m "Initial commit - Multi Theme Switcher App"
+git branch -M main
+git push -u origin main
+
+

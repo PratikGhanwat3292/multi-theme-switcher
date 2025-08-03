@@ -1,0 +1,23 @@
+.theme1 {
+  --bg: #ffffff;
+  --text: #111111;
+  --font: 'Arial', sans-serif;
+}
+
+.theme2 {
+  --bg: #1e1e2f;
+  --text: #ffffff;
+  --font: 'Georgia', serif;
+}
+
+.theme3 {
+  --bg: #fef3c7;
+  --text: #6b21a8;
+  --font: 'Pacifico', cursive;
+}
+
+body {
+  background-color: var(--bg);
+  color: var(--text);
+  font-family: var(--font);
+}
